@@ -10,7 +10,7 @@ import java.net.Socket;
  * A util class that implements all the logic required for building {@link MessageBoardClient}.
  */
 public class ClientUtil {
-    private ClientUtil() {
+    private ClientUtilll() {
     }
 
     /**
